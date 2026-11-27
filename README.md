@@ -10,7 +10,6 @@ This project is a data cleanup project for Beebahluxxee, an online jewelry store
 
 
 ## Data Dictionary
-
 The data dictionary describes the fields in the original dataset, their purpose, expected data types, and the issues identified during the initial data inspection.
 
 | Column | Description | Expected Data Type | Cleaning Notes |
@@ -40,3 +39,25 @@ The data dictionary describes the fields in the original dataset, their purpose,
 
 > **Note:** Customer identifying information, including customer names, email addresses, and phone numbers, has been excluded from the dataset. Customer IDs are retained to support customer related analysis while protecting personal information.
 
+## Tools and Techniques
+- Microsoft Excel
+- PivotTables and frequency tables
+- TRIM()
+- IF()
+- IFERROR()
+- VALUE()
+- SUBSTITUTE()
+- XLOOKUP()
+- Reference-table validation
+- Duplicate checking
+- Data-type and formatting standardization
+- ChatGPT
+
+## AI Assistance
+From the Quantity column onward, I developed some cleaning formulas with assistance from ChatGPT. I described the data table structure, the issues I observed and the cleaning task I wanted to perform, ChatGPT then suggested formulas based on that description. I applied the formulas in Excel, reviewed the outputs, and checked the results as part of the cleaning process.
+
+## Outcome
+The dataset was cleaned and prepared for the next phase: exploratory data analysis (EDA). The cleaning process focused on consistency, accuracy where verifiable, traceability, and preserving information when the correct value could not be confidently determined.
+
+## Next Phase
+The next step is exploratory data analysis, investigating business trends, and developing visualizations or dashboards to answer questions about sales, products, customers, order patterns, and operational performance.
