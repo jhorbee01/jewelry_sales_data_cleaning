@@ -32,7 +32,11 @@ The data dictionary describes the fields in the original dataset, their purpose,
 | Quantity | Number of units ordered | Whole number | Text values, negative values and an outlier. |
 | Unit_Price_NGN | Price per item in Nigerian naira | Currency/Number | Mixed numeric and currency text, plus an invalid negative value. |
 | Sales_Amount_NGN | Recorded order amount in Nigerian naira | Currency/Number | Compare with Quantity × Unit_Price_NGN; some records do not reconcile. |
-| Sales_Channel | Where the order originated | Category | Social and referral channels only (Instagram, WhatsApp, TikTok, Referral); no website or physical store. |
+| Sales_Channel | Where the order originated | Category | Social and referral channels only: Instagram, WhatsApp, TikTok, Referral |
 | Payment_Method | How the customer paid | Category | Payment options include Card, Bank Transfer, Cash and POS |
 | Order_Status | Current order status | Category | Inconsistent labels and status variants. |
 | Delivery_Method | How the order was fulfilled | Category | Check consistency and missing values. |
+
+
+> **Note:** Customer identifying information, including customer names, email addresses, and phone numbers, has been excluded from the dataset. Customer IDs are retained to support customer related analysis while protecting personal information.
+
